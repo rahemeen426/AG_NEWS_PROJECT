@@ -1,0 +1,12 @@
+pandas
+numpy
+yfinance
+scikit-learn
+nltk
+transformers
+torch
+streamlit
+plotly
+sentencepiece
+tiktoken
+torchvision
